@@ -1,0 +1,15 @@
+Title: Test Case — Verify Navigation to Kaspi Pay Login Page
+
+Description:
+This test case verifies that a user can successfully navigate from the Kaspi.kz homepage to the Kaspi Pay login page and that the “Sign In” button is visible, confirming the page has loaded correctly.
+
+Test Steps:
+1. Open the Kaspi.kz main page in a web browser.
+2. Wait until the “Connect” button is visible.
+3. Click on the “Connect” button.
+4. Wait for the “Login” button to appear.
+5. Click the “Login” button to navigate to the Kaspi Pay login page.
+6. Verify that the “Sign In” button is displayed on the Kaspi Pay login page.
+
+Expected Result:
+The system navigates to the Kaspi Pay login page, and the “Sign In” button is visible, indicating successful page loading.

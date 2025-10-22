@@ -1,0 +1,19 @@
+Test Case Name: Login With Valid Credentials on SauceDemo
+
+Description:
+This test verifies that a user can successfully log in to the SauceDemo website using valid credentials.
+
+Preconditions:
+- User has access to https://www.saucedemo.com/
+- Valid login credentials are available (standard_user / secret_sauce)
+
+Steps:
+1. Open browser and navigate to https://www.saucedemo.com/
+2. Wait for the username and password fields to appear
+3. Enter username "standard_user"
+4. Enter password "secret_sauce"
+5. Click on the "Login" button
+6. Wait until the inventory page is visible
+
+Expected Result:
+User is successfully logged in and redirected to the Inventory page displaying the list of products.

@@ -1,0 +1,14 @@
+Title: Test Case — Open Kaspi Gold Page Navigation
+
+Description:
+This test verifies that the user can successfully navigate to the "Open Kaspi Gold" page and confirm that the QR code image is displayed on the screen.
+
+Test Steps:
+1. Open the Kaspi.kz main page in a web browser.
+2. Navigate to the "For Clients" section.
+3. Navigate to the "Kaspi Gold" subsection below the section "Products of kaspi.kz"
+3. Wait for the button "Open Kaspi Gold" to be appeared.
+4. Verify that the QR code image is visible on the page.
+
+Expected Result:
+The system successfully displays the QR code image.

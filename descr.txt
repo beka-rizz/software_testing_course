@@ -1,0 +1,15 @@
+Test Case Name: Add Product To Cart And Verify
+
+Test Steps:
+1. Open the Demo-blaze homepage.
+2. Select a product (e.g., Samsung galaxy s6) from the list.
+3. Click on the product to open its details page.
+4. Click the “Add to cart” button.
+5. Accept the confirmation alert that appears.
+6. Navigate to the Cart page.
+7. Verify that the selected product appears in the cart list.
+8. Close the browser.
+
+Expected Result:
+A success alert appears confirming the product was added.
+The selected product is displayed in the cart.

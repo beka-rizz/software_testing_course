@@ -1,0 +1,7 @@
+username_field = 'id=user-name'
+password_field = 'id=password'
+login_button   = 'id=login-button'
+inventory_page = 'xpath=//div[@class="inventory_list"]'
+menu_button = '//*[@id="react-burger-menu-btn"]'
+logout_link = '//*[@id="logout_sidebar_link"]'
+login_page_field = 'id=login-button'

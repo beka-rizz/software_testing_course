@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on darwin)" generated="2025-10-23T02:22:04.648681" rpa="false" schemaversion="5">
+<suite id="s1" name="Kaspi Tests" source="/Users/bekarysnurgasym/Desktop/Programming/Projects/Testing Projects/kaspi tests/kaspi_tests.robot">
+<test id="s1-t1" name="Open Kaspi Gold Page Navigation" line="6">
+<kw name="Open Browser To Kaspi" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:04.694612" level="INFO">Opening browser 'chrome' to base url 'https://kaspi.kz/'.</msg>
+<arg>${base_url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-23T02:22:04.694523" elapsed="0.900391"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-23T02:22:05.595169" elapsed="0.358804"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:04.694284" elapsed="1.259797"/>
+</kw>
+<kw name="Navigate To Open Kaspi Gold" owner="resources">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${for_clients_link}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-23T02:22:05.954432" elapsed="0.009267"/>
+</kw>
+<kw name="Mouse Over" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:05.963938" level="INFO">Simulating Mouse Over on element '//*[@id="header"]/div/div/nav/li[1]/div[1]'.</msg>
+<arg>${for_clients_link}</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<status status="PASS" start="2025-10-23T02:22:05.963808" elapsed="0.268726"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:07.233930" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:06.232872" elapsed="1.001492"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${kaspi_gold_button}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-23T02:22:07.234928" elapsed="0.020561"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:07.256022" level="INFO">Clicking element '//*[@id="clients"]/div[1]/a[1]'.</msg>
+<arg>${kaspi_gold_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-23T02:22:07.255754" elapsed="0.067734"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:08.325771" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:07.323586" elapsed="1.002593"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:08.327381" level="INFO">Clicking button '//*[@id="main"]/div/div[1]/div[2]/div/div[3]/button'.</msg>
+<arg>${open_kaspi_gold_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-23T02:22:08.326720" elapsed="0.049267"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:05.954287" elapsed="2.421777"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:10.377024" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:08.376183" elapsed="2.001231"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:10.391669" level="INFO">Current page contains element '//*[@id="base-modal"]/div[2]/div[4]/img'.</msg>
+<arg>${qr_to_app}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-10-23T02:22:10.378133" elapsed="0.013632"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:04.694079" elapsed="5.697938"/>
+</test>
+<test id="s1-t2" name="Close Browser" line="12">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-10-23T02:22:10.392688" elapsed="0.077951"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:10.392315" elapsed="0.078472"/>
+</test>
+<test id="s1-t3" name="Kaspi Pay Login Page" line="15">
+<kw name="Open Browser To Kaspi" owner="resources">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:10.471218" level="INFO">Opening browser 'chrome' to base url 'https://kaspi.kz/'.</msg>
+<arg>${base_url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-23T02:22:10.471122" elapsed="0.791386"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-23T02:22:11.262718" elapsed="0.359745"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:10.471023" elapsed="1.151518"/>
+</kw>
+<kw name="Navigate to Kaspi Pay Login Page" owner="resources">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${connect_button}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-23T02:22:11.622853" elapsed="0.009036"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:11.632107" level="INFO">Clicking element '//*[@id="main"]/div/div[4]/div/div[2]/div[1]/div/div[1]/div[2]/div[2]/a'.</msg>
+<arg>${connect_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-23T02:22:11.631991" elapsed="0.072254"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:12.704629" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:11.704342" elapsed="1.000662"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${login_button}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-23T02:22:12.705540" elapsed="0.017826"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:13.724325" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:12.723514" elapsed="1.001152"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:13.725782" level="INFO">Clicking element '//*[@id="main"]/div/div[1]/div[2]/div/div[3]/div/a'.</msg>
+<arg>${login_button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-23T02:22:13.725139" elapsed="0.418920"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:11.622717" elapsed="2.521421"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-23T02:22:16.144842" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-23T02:22:14.144237" elapsed="2.000981"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-10-23T02:22:16.161059" level="INFO">Current page contains element '//*[@id="signInButton"]'.</msg>
+<arg>${sign_in_button}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-10-23T02:22:16.145919" elapsed="0.015238"/>
+</kw>
+<status status="PASS" start="2025-10-23T02:22:10.470873" elapsed="5.690511"/>
+</test>
+<status status="PASS" start="2025-10-23T02:22:04.649464" elapsed="11.512442"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Kaspi Tests" id="s1" pass="3" fail="0" skip="0">Kaspi Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

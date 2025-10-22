@@ -1,0 +1,10 @@
+for_clients_link = '//*[@id="header"]/div/div/nav/li[1]/div[1]'
+kaspi_gold_button = '//*[@id="clients"]/div[1]/a[1]'
+open_kaspi_gold_button = '//*[@id="main"]/div/div[1]/div[2]/div/div[3]/button'
+qr_to_app = '//*[@id="base-modal"]/div[2]/div[4]/img'
+
+connect_button = '//*[@id="main"]/div/div[4]/div/div[2]/div[1]/div/div[1]/div[2]/div[2]/a'
+login_button = '//*[@id="main"]/div/div[1]/div[2]/div/div[3]/div/a'
+phone_input = '//*[@id="signInLogin"]'
+password_input = '//*[@id="signInPassword"]'
+sign_in_button = '//*[@id="signInButton"]'
