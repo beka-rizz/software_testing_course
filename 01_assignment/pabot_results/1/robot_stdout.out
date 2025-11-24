@@ -1,0 +1,24 @@
+2025-11-24T14:24:10Z [browserstack_sdk.__init__][INFO] - SDK run started with id: ab4d663b-263a-4b57-aedf-f1b61aaadfc9
+2025-11-24T14:24:10Z [browserstack_sdk.__init__][INFO] - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-11-24T14:24:12Z [browserstack_sdk.__init__][INFO] - Setting up for Browserstack, using framework: robot
+==============================================================================
+Saucedemo Tests                                                               
+==============================================================================
+Saucedemo Tests.Login Test                                                    
+==============================================================================
+Login With Valid Credentials                                          2025-11-24T14:24:12Z [browserstack_sdk.__init__][INFO] - Completed setup!
+| PASS |
+------------------------------------------------------------------------------
+Add To Cart And Verify In Cart                                        2025-11-24T14:24:30Z [browserstack_sdk.__init__][INFO] - Completed setup!
+Product in cart: Sauce Labs Backpack
+| PASS |
+------------------------------------------------------------------------------
+Saucedemo Tests.Login Test                                            | PASS |
+2 tests, 2 passed, 0 failed
+==============================================================================
+Saucedemo Tests                                                       | PASS |
+2 tests, 2 passed, 0 failed
+==============================================================================
+Output:  /Users/bekarysnurgasym/Desktop/Programming/Projects/Testing Projects/01_assignment/pabot_results/1/output.xml
+2025-11-24T14:25:05Z [browserstack_sdk.__init__][INFO] - Handling session close
+2025-11-24T14:25:05Z [browserstack_sdk.__init__][INFO] - All done!

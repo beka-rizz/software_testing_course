@@ -1,0 +1,242 @@
+<robot generator="Robot 7.3.2 (Python 3.13.5 on darwin)" generated="2025-11-24T19:24:12.507337" rpa="false" schemaversion="5">
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Saucedemo Tests" id="s1" pass="2" fail="0" skip="0">Saucedemo Tests</stat>
+<stat name="Login Test" id="s1-s1" pass="2" fail="0" skip="0">Saucedemo Tests.Login Test</stat>
+</suite>
+</statistics>
+<suite name="Suites" id="s0"><suite id="s1-s1" name="Login Test OS X, Sequoia, Firefox, latest" source="/Users/bekarysnurgasym/Desktop/Programming/Projects/Testing Projects/01_assignment/saucedemo tests/login_test.robot">
+<test id="s1-s1-t1" name="Login With Valid Credentials" line="29">
+<kw name="Login To SauceDemo">
+<kw name="Open Browser To SauceDemo">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:12.527565" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-11-24T19:24:12.571074" level="INFO">Completed setup!</msg>
+<arg>${base_url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-24T19:24:12.527325" elapsed="9.895021" />
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-24T19:24:22.425721" elapsed="0.757988" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:24.187497" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:23.186132" elapsed="1.002843" />
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${username_field}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-24T19:24:24.191949" elapsed="0.163927" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:12.526982" elapsed="11.832213" />
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:24.361641" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${username_field}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:24.360708" elapsed="0.478271" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:25.845239" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:24.842469" elapsed="1.003567" />
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:25.847537" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>${password_field}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:25.847027" elapsed="0.763693" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:27.613882" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:26.611662" elapsed="1.004376" />
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:27.619233" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>${login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:27.618154" elapsed="0.609059" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:12.526722" elapsed="15.702681" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:29.232724" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:28.230811" elapsed="1.004087" />
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:29.394646" level="INFO">Current page contains element 'xpath=//div[@class="inventory_list"]'.</msg>
+<arg>${inventory_page}</arg>
+<arg>10s</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-11-24T19:24:29.236094" elapsed="0.160917" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:12.525932" elapsed="16.873086" />
+</test>
+<test id="s1-s1-t2" name="Add To Cart And Verify In Cart" line="34">
+<kw name="Login To SauceDemo">
+<kw name="Open Browser To SauceDemo">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:30.255710" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-11-24T19:24:30.315748" level="INFO">Completed setup!</msg>
+<arg>${base_url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-24T19:24:30.255265" elapsed="9.304751" />
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-24T19:24:39.561649" elapsed="0.907162" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:41.472894" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:40.471388" elapsed="1.004094" />
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${username_field}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-24T19:24:41.477223" elapsed="0.264603" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:30.254876" elapsed="11.490657" />
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:41.748130" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${username_field}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:41.747049" elapsed="0.453971" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:43.205924" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:42.203150" elapsed="1.004957" />
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:43.211193" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>${password_field}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:43.210192" elapsed="0.433503" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:44.645832" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:43.644764" elapsed="1.002916" />
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:44.652528" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>${login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:44.650971" elapsed="0.634758" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:30.254301" elapsed="15.034243" />
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//button[@data-test='add-to-cart-sauce-labs-backpack']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-24T19:24:45.289853" elapsed="0.378198" />
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath=//button[@data-test='add-to-cart-sauce-labs-backpack']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-24T19:24:45.669228" elapsed="0.591279" />
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:46.261202" level="INFO">Clicking button 'xpath=//button[@data-test='add-to-cart-sauce-labs-backpack']'.</msg>
+<arg>xpath=//button[@data-test='add-to-cart-sauce-labs-backpack']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:46.260863" elapsed="1.119262" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:49.385846" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:47.382443" elapsed="2.005833" />
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>class=shopping_cart_link</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-24T19:24:49.389859" elapsed="0.650459" />
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:24:50.041901" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
+<arg>class=shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:24:50.041220" elapsed="0.412310" />
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-24T19:24:52.456208" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-24T19:24:50.454667" elapsed="2.002767" />
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//div[@class='cart_item']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-24T19:24:52.458526" elapsed="0.135269" />
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:25:00.771639" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-11-24T19:24:52.594757" elapsed="8.177142" />
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-11-24T19:25:01.057835" level="INFO">${product_name} = Sauce Labs Backpack</msg>
+<var>${product_name}</var>
+<arg>xpath=//div[@class='inventory_item_name']</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-24T19:25:00.772598" elapsed="0.286185" />
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Product in cart: ${product_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-11-24T19:25:01.059724" elapsed="0.001465" />
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${product_name}</arg>
+<arg>Sauce Labs</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-11-24T19:25:01.062393" elapsed="0.000914" />
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-24T19:25:01.064011" elapsed="3.315328" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:30.252553" elapsed="34.127827" />
+</test>
+<kw name="Close Browser" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-24T19:25:04.384422" elapsed="0.000523" />
+</kw>
+<status status="PASS" start="2025-11-24T19:25:04.382702" elapsed="0.002691" />
+</kw>
+<status status="PASS" start="2025-11-24T19:24:12.512664" elapsed="51.873491" />
+</suite>
+<status status="PASS" start="2025-11-24T19:24:12.512664" elapsed="51.873491" />
+</suite><errors>
+</errors>
+</robot>

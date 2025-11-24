@@ -1,0 +1,22 @@
+userName: bekarysnurgasym_98giwu
+accessKey: 2cpUC8ypBmsUxwskzQzP
+platforms:
+  - os: OS X
+    osVersion: Sequoia
+    browserName: Chrome
+    browserVersion: latest
+  - os: OS X
+    osVersion: Sequoia
+    browserName: Firefox
+    browserVersion: latest
+  - os: OS X
+    osVersion: Sequoia
+    browserName: Safari
+    browserVersion: 18.4
+parallelsPerPlatform: 1
+browserstackLocal: false
+buildName: assignment-3-and-4
+projectName: Software-Testing-and-Debugging
+networkLogs: true
+consoleLogs: info
+framework: robot

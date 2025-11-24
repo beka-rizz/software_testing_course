@@ -1,0 +1,5 @@
+datasources:ebd9b89a9eac4c2b760d626975d14b695ae5b602
+commandlineoptions:2aa104e394991a3d46ef7f17d90f1c72524c8b7d
+suitesfrom:no-suites-from-option
+file:567d725a44deac99d71052ecf495c4311a4caddf
+--suite Saucedemo Tests.Login Test

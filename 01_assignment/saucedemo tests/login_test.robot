@@ -39,15 +39,14 @@ Add To Cart And Verify In Cart
     Click Button    xpath=//button[@data-test='add-to-cart-sauce-labs-backpack']
     Sleep    2s
 
-    # Verify button changed to "Remove" to confirm add worked
-    Wait Until Element Is Visible    xpath=//button[@data-test='remove-sauce-labs-backpack']    10s
+    Wait Until Element Is Visible    xpath=//button[@data-test='remove-sauce-labs-backpack']    20s
 
-    # Now go to cart
     Scroll Element Into View    class=shopping_cart_link
     Click Element    class=shopping_cart_link
     Sleep    2s
 
-    # Wait for cart page
+#    Click Element    //button[text()='ОК']
+
     Wait Until Page Contains Element    xpath=//div[@class='cart_item']    10s
     Capture Page Screenshot
 

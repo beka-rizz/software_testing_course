@@ -1,0 +1,18 @@
+--suite Saucedemo Tests.Login Test
+--variable BSTACKDEFLOCALIDENTIFIER:
+--variable BSTACKPLATFORMINDEX:1
+--variable CALLER_ID:efac20827d844f0ab5022af61c4660b1
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:0
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:3
+--variable PABOTQUEUEINDEX:1
+--variable PABOTLASTLEVEL:Saucedemo Tests.Login Test.PABOT_noend
+--listener /Users/bekarysnurgasym/Desktop/Programming/Projects/Testing Projects/env/lib/python3.13/site-packages/browserstack_sdk/bstack_robot_listener.py
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir ./pabot_results/1
+--consolecolors off
+--consolemarkers off
+./saucedemo tests
